@@ -140,6 +140,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="clear.cpp" />
+    <ClCompile Include="design.cpp" />
     <ClCompile Include="display.cpp" />
     <ClCompile Include="FileName.cpp" />
     <ClCompile Include="place.cpp" />
